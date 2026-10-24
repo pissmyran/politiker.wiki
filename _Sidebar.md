@@ -1,0 +1,7 @@
+- [Start](Home)
+- [Översikt](Översikt)
+- [Arkitektur](Arkitektur)
+- [Drift](Drift)
+- [Kontaktregistret](Kontaktregistret)
+- [Docker](Docker)
+- [Källkod på GitHub](https://github.com/VineDrinker/politiker#readme)
