@@ -4,4 +4,4 @@
 - [Drift](Drift)
 - [Kontaktregistret](Kontaktregistret)
 - [Docker](Docker)
-- [Källkod på GitHub](https://github.com/VineDrinker/politiker#readme)
+- [Källkod på GitHub](https://github.com/pissmyran/politiker#readme)
